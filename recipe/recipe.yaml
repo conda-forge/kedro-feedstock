@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.8.0"
+  version: "1.9.0"
 
 package:
   name: kedro
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/k/kedro/kedro-${{ version }}.tar.gz
-  sha256: e732a8f98e671be0dedfc047d309c8f3e1b745788a1b9f34d0d2721ef2cef2f0
+  sha256: 4abe042a06ec15bb4ec37abafaccb1f982a371ff4cf5407a4498a8fc93734c9c
 
 build:
   number: 0
